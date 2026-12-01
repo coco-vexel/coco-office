@@ -102,8 +102,8 @@
   "devDependencies": {
     "happy-dom": "21.0.4",
     "jszip": "^3.10.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
     "@coco-vexel/coco-office-oojson": "workspace:^1.0.16"
   }
 }
