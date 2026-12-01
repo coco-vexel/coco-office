@@ -94,10 +94,10 @@
     "@coco-vexel/coco-office": "workspace:^1.0.16",
     "prosemirror-commands": "^1.7.2",
     "prosemirror-keymap": "^1.2.3",
-    "prosemirror-model": "^1.25.12",
+    "prosemirror-model": "^1.25.13",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-transform": "^1.12.4",
-    "prosemirror-view": "^1.42.9"
+    "prosemirror-transform": "^1.12.7",
+    "prosemirror-view": "^1.44.0"
   },
   "devDependencies": {
     "happy-dom": "21.0.4",
